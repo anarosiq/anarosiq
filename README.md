@@ -37,6 +37,7 @@ alias:       anarosiq
 studying:    Desenvolvimento de Sistemas @ ETEC
 interests:   [tecnologia, programação, desenvolvimento web]
 learning_by: [estudos, cursos online, projetos próprios]
+languages:   [Português, English (advanced)]
 status:      aprendendo, construindo e criando
 ```
 
