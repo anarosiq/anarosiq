@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img width="100%" alt="ANAROSIQ" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:071426,45:123B63,100:167DB5&text=ANAROSIQ&fontColor=EAF6FF&fontSize=78&fontAlignY=38&animation=twinkling&desc=Dark%20Cosmic%20Tech%20%C2%B7%20Digital%20Space&descColor=65C8FF&descSize=18&descAlignY=60&section=header" />
+<img width="100%" alt="ANAROSIQ" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:071426,45:123B63,100:167DB5&text=ANAROSIQ&fontColor=EAF6FF&fontSize=78&fontAlignY=45&animation=scaling&section=header" />
 
 <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=65C8FF&center=true&vCenter=true&width=640&height=40&lines=Welcome+to+my+digital+space.;Learning%2C+building+and+creating.;Turning+ideas+into+digital+experiences." />
 
@@ -64,7 +64,7 @@ e cada projeto é uma oportunidade de aprender algo novo.
   <tr>
     <td><b>🗄️ Database</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+      <img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="MySQL Supabase" />
     </td>
   </tr>
   <tr>
@@ -85,21 +85,6 @@ e cada projeto é uma oportunidade de aprender algo novo.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:65C8FF,100:071426&section=header" alt="divider" />
 
-<!-- ═══════════════ JOURNEY ═══════════════ -->
-## ✦ My Development Journey
-
-```text
-[01] ETEC ─────────── Desenvolvimento de Sistemas
- │
-[02] Cursos online ── estudo contínuo de programação e web
- │
-[03] Projetos ─────── colocando o aprendizado em prática
- │
-[04] Próximo passo ── seguir aprendendo, construindo e criando_
-```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:167DB5,100:071426&section=header" alt="divider" />
-
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 ## ✦ Featured Projects
 
@@ -110,14 +95,14 @@ e cada projeto é uma oportunidade de aprender algo novo.
       <p>Site interativo de quiz sobre filmes.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Bellebooks</h3>
-      <p>Projeto relacionado a livros.</p>
+      <h3>🌎 FluencyLab</h3>
+      <p>Site de cursos de idiomas.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💧 Projeto Ciclo da Água</h3>
-      <p>Projeto educativo sobre o ciclo da água.</p>
+      <h3>📄 PROXEN</h3>
+      <p>Site de currículos.</p>
     </td>
     <td width="50%" valign="top">
       <h3>💄 Calestine</h3>
