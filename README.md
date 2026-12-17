@@ -1,174 +1,164 @@
-\<!-- ═══════════════ HEADER ═══════════════ -->
+<!-- ═══════════════ HEADER ═══════════════ -->
+<div align="center">
 
-\<div align="center">
+<img width="100%" alt="ANAROSIQ" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:071426,45:123B63,100:167DB5&text=ANAROSIQ&fontColor=EAF6FF&fontSize=78&fontAlignY=38&animation=twinkling&desc=Dark%20Cosmic%20Tech%20%C2%B7%20Digital%20Space&descColor=65C8FF&descSize=18&descAlignY=60&section=header" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,40:123B63,100:167DB5&height=180&section=header&text=ANAROSIQ&fontSize=55&fontColor=EAF6FF&fontAlignY=42&animation=fadeIn&desc=SYSTEMS%20DEVELOPMENT%20%7C%20CREATIVE%20TECH&descSize=13&descAlignY=65&descColor=8CCFFF](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,40:123B63,100:167DB5\&height=180\&section=header\&text=ANAROSIQ\&fontSize=55\&fontColor=EAF6FF\&fontAlignY=42\&animation=fadeIn\&desc=SYSTEMS%20DEVELOPMENT%20%7C%20CREATIVE%20TECH\&descSize=13\&descAlignY=65\&descColor=8CCFFF)" width="100%" />
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=65C8FF&center=true&vCenter=true&width=640&height=40&lines=Welcome+to+my+digital+space.;Learning%2C+building+and+creating.;Turning+ideas+into+digital+experiences." />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=65C8FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+digital+space;Learning+%7C+Building+%7C+Creating;Turning+ideas+into+digital+experiences](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=900\&color=65C8FF\&center=true\&vCenter=true\&width=500\&lines=Welcome+to+my+digital+space;Learning+%7C+Building+%7C+Creating;Turning+ideas+into+digital+experiences)" />
+<br/>
 
-\</div>
+<img alt="Status" src="https://img.shields.io/badge/STATUS-LEARNING-167DB5?style=flat-square&labelColor=071426" />
+<img alt="ETEC" src="https://img.shields.io/badge/ETEC-DESENVOLVIMENTO%20DE%20SISTEMAS-123B63?style=flat-square&labelColor=071426" />
+<img alt="Focus" src="https://img.shields.io/badge/FOCUS-WEB%20DEVELOPMENT-65C8FF?style=flat-square&labelColor=071426" />
 
----
+</div>
 
-## ◈ SYSTEM PROFILE
+<br/>
+
+<!-- ═══════════════ APRESENTAÇÃO ═══════════════ -->
+<div align="center">
+
+### `> hello, world_`
+
+**Oi, eu sou a Ana Beatriz!**
+Estudante de Desenvolvimento de Sistemas na ETEC, construindo meu caminho na tecnologia
+com estudos, cursos online e projetos próprios.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:65C8FF,100:071426&section=header" alt="divider" />
+
+</div>
+
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
+## ✦ About Me
+
+```yaml
+name:        Ana Beatriz
+alias:       anarosiq
+studying:    Desenvolvimento de Sistemas @ ETEC
+interests:   [tecnologia, programação, desenvolvimento web]
+learning_by: [estudos, cursos online, projetos próprios]
+status:      aprendendo, construindo e criando
+```
+
+Gosto de transformar ideias em experiências digitais. Ainda estou no começo da jornada,
+e cada projeto é uma oportunidade de aprender algo novo.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:167DB5,100:071426&section=header" alt="divider" />
+
+<!-- ═══════════════ TECHNOLOGIES ═══════════════ -->
+## ✦ Technologies & Tools
+
+<table>
+  <tr>
+    <td width="200"><b>🌐 Web Development</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>⌨️ Programming</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Database</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🛠️ Development Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="VS Code Git GitHub" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>📊 Productivity</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Word-123B63?style=for-the-badge&labelColor=071426" alt="Microsoft Word" />
+      <img src="https://img.shields.io/badge/Excel-167DB5?style=for-the-badge&labelColor=071426" alt="Microsoft Excel" />
+      <img src="https://img.shields.io/badge/PowerPoint-65C8FF?style=for-the-badge&labelColor=071426&color=65C8FF" alt="Microsoft PowerPoint" />
+    </td>
+  </tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:65C8FF,100:071426&section=header" alt="divider" />
+
+<!-- ═══════════════ JOURNEY ═══════════════ -->
+## ✦ My Development Journey
 
 ```text
-╭──────────────────────────────────────────╮
-│             ANAROSIQ SYSTEM              │
-╰──────────────────────────────────────────╯
-
-  USER       : Ana Beatriz
-  ROLE       : Systems Development Student
-  FOCUS      : Front-end Development
-  LOCATION   : Brazil
-
-  STATUS     : ONLINE
-  MODE       : CONTINUOUS LEARNING
-
-  [████████████████████] INITIALIZED
+[01] ETEC ─────────── Desenvolvimento de Sistemas
+ │
+[02] Cursos online ── estudo contínuo de programação e web
+ │
+[03] Projetos ─────── colocando o aprendizado em prática
+ │
+[04] Próximo passo ── seguir aprendendo, construindo e criando_
 ```
 
-## ◈ ABOUT ME
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:167DB5,100:071426&section=header" alt="divider" />
 
-Hi! I'm Ana Beatriz, a Systems Development student passionate about technology, programming and digital creation.
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+## ✦ Featured Projects
 
-I'm currently developing my skills through academic studies, online courses and personal projects.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Cineverso Quiz</h3>
+      <p>Site interativo de quiz sobre filmes.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Bellebooks</h3>
+      <p>Projeto relacionado a livros.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💧 Projeto Ciclo da Água</h3>
+      <p>Projeto educativo sobre o ciclo da água.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💄 Calestine</h3>
+      <p>Site de uma loja de cosméticos.</p>
+    </td>
+  </tr>
+</table>
 
-My goal is to keep learning, building meaningful projects and growing as a developer.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:65C8FF,100:071426&section=header" alt="divider" />
 
-### A little about my journey
-
-```javascript
-const anarosiq = {
-  education: "Systems Development",
-  
-  interests: [
-    "Web Development",
-    "Technology",
-    "UI Design",
-    "Software Development"
-  ],
-
-  technologies: [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Python",
-    "MySQL"
-  ],
-
-  currentlyLearning: [
-    "Python",
-    "JavaScript",
-    "Database Fundamentals"
-  ],
-
-  mindset: "Always learning, always building."
-};
-```
-
----
-
-## ◈ TECHNOLOGIES & TOOLS
-
-### Programming & Web Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,python,mysql](https://skillicons.dev/icons?i=html,css,js,python,mysql)" /> \</p>
-
-### Development Tools
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=vscode,git,github](https://skillicons.dev/icons?i=vscode,git,github)" /> \</p>
-
-### Productivity & Office
-
-\<p align="left">   \<img src="[https://img.shields.io/badge/Microsoft_Word-185ABD?style=for-the-badge&logo=microsoftword&logoColor=white](https://img.shields.io/badge/Microsoft_Word-185ABD?style=for-the-badge\&logo=microsoftword\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge\&logo=microsoftpowerpoint\&logoColor=white)" /> \</p>
-
----
-
-## ◈ MY DEVELOPMENT PROCESS
-
-I enjoy exploring the different stages of creating a digital project.
+<!-- ═══════════════ LEARNING ═══════════════ -->
+## ✦ Currently Learning
 
 ```text
-  IDEA
-   |
-   v
-  RESEARCH
-   |
-   v
-  PLANNING
-   |
-   v
-  DESIGN & UI
-   |
-   v
-  DEVELOPMENT
-   |
-   v
-  TESTING
-   |
-   v
-  DEPLOYMENT
-   |
-   v
-  PROJECT COMPLETED
+> studying   Desenvolvimento de Sistemas (ETEC)
+> practicing HTML · CSS · JavaScript · Python · MySQL
+> using      Git & GitHub para versionar meus projetos
+> goal       evoluir um projeto de cada vez_
 ```
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:071426,50:167DB5,100:071426&section=header" alt="divider" />
 
-## ◈ FEATURED PROJECTS
+<!-- ═══════════════ STATS ═══════════════ -->
+## ✦ GitHub Statistics
 
-Some projects from my learning journey:
+<div align="center">
 
-| Project                  | Description                                |
-| :----------------------- | :----------------------------------------- |
-| 🎬 Cineverso Quiz        | Interactive movie quiz website.            |
-| 📚 Bellebooks            | Book-related web project.                  |
-| 🌱 Projeto Ciclo da Água | Educational project about the water cycle. |
-| 🛍️ Calestine            | Cosmetics store website.                   |
+<img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=anarosiq&show_icons=true&hide_border=true&bg_color=071426&title_color=65C8FF&icon_color=167DB5&text_color=EAF6FF&ring_color=65C8FF" />
+<img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anarosiq&layout=compact&hide_border=true&bg_color=071426&title_color=65C8FF&text_color=EAF6FF" />
 
----
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=anarosiq&background=071426&border=123B63&ring=65C8FF&fire=167DB5&currStreakNum=EAF6FF&currStreakLabel=65C8FF&sideNums=EAF6FF&sideLabels=65C8FF&dates=123B63" />
 
-## ◈ CURRENTLY EXPLORING
+</div>
 
-```text
-[LEARNING PATH]
+<br/>
 
-01. HTML & CSS
-    Web structure and styling
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<div align="center">
 
-02. JavaScript
-    Programming and interactivity
+<img alt="Typing footer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=65C8FF&center=true&vCenter=true&width=520&height=30&lines=Thanks+for+visiting+my+digital+space.;Always+learning%2C+always+building." />
 
-03. Python
-    Programming fundamentals
+<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:071426,55:123B63,100:167DB5&animation=twinkling&section=footer" />
 
-04. MySQL
-    Database fundamentals
-
-05. Front-end Development
-    Building responsive interfaces
-
-06. Git & GitHub
-    Version control and collaboration
-```
-
----
-
-## ◈ BEYOND THE CODE
-
-Technology is more than writing code. I also enjoy exploring creativity, design, problem-solving and new ideas.
-
-I believe every project is an opportunity to learn something new.
-
----
-
-\<div align="center">
-
-### BUILD. LEARN. EVOLVE.
-
-*One line of code at a time.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:167DB5,50:123B63,100:071426&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:167DB5,50:123B63,100:071426\&height=110\&section=footer)" width="100%" />
-
-\</div>
+</div>
